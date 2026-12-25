@@ -1,6 +1,6 @@
 
 # Hide everything by default
-*
+
 
 # Allow root configuration and deployment files
 !.gitignore
